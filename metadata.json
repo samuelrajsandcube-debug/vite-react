@@ -1,0 +1,7 @@
+{
+  "name": "SafeArrival - Destination Alarm",
+  "description": "A simple travel alarm app that notifies you before you reach your destination, perfect for long bus or train journeys.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
